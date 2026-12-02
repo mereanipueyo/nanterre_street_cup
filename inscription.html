@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscriptions – Nanterre Street Cup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="barre">
+      <a href="index.html" class="logo">Nanterre <span>Street Cup</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="evenement.html">L'événement</a></li>
+          <li><a href="programme.html">Programme</a></li>
+          <li><a href="infos.html">Infos pratiques</a></li>
+          <li><a href="inscription.html" class="actif">Inscriptions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="bandeau">
+    <h1>Inscrivez votre équipe</h1>
+    <p>48 places disponibles : 16 équipes par catégorie, premiers inscrits, premiers servis.</p>
+  </div>
+
+  <main>
+
+    <section>
+      <h2>Tarifs par équipe</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Catégorie</th>
+            <th>Tarif</th>
+            <th>Équipe étudiante</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Jeunes (12-15 ans)</td>
+            <td>Gratuit</td>
+            <td>–</td>
+          </tr>
+          <tr>
+            <td>Open (16 ans et plus)</td>
+            <td>30 €</td>
+            <td>15 €</td>
+          </tr>
+          <tr>
+            <td>Féminine (14 ans et plus)</td>
+            <td>20 €</td>
+            <td>10 €</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Formulaire d'inscription</h2>
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>L'équipe</legend>
+
+          <label for="equipe">Nom de l'équipe</label>
+          <input type="text" id="equipe" name="equipe" required>
+
+          <label for="categorie">Catégorie</label>
+          <select id="categorie" name="categorie" required>
+            <option value="">-- Choisir une catégorie --</option>
+            <option value="jeunes">Jeunes (12-15 ans)</option>
+            <option value="open">Open (16 ans et plus)</option>
+            <option value="feminine">Féminine (14 ans et plus)</option>
+          </select>
+
+          <label for="ville">Ville ou quartier</label>
+          <input type="text" id="ville" name="ville">
+        </fieldset>
+
+        <fieldset>
+          <legend>Le ou la capitaine</legend>
+
+          <label for="nom">Nom et prénom</label>
+          <input type="text" id="nom" name="nom" required>
+
+          <label for="naissance">Date de naissance</label>
+          <input type="date" id="naissance" name="naissance" required>
+
+          <label for="email">Adresse e-mail</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="tel">Téléphone</label>
+          <input type="tel" id="tel" name="tel" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Les autres joueurs (4 maximum)</legend>
+
+          <label for="joueur2">Joueur 2</label>
+          <input type="text" id="joueur2" name="joueur2" required>
+
+          <label for="joueur3">Joueur 3</label>
+          <input type="text" id="joueur3" name="joueur3" required>
+
+          <label for="joueur4">Remplaçant 1 (facultatif)</label>
+          <input type="text" id="joueur4" name="joueur4">
+
+          <label for="joueur5">Remplaçant 2 (facultatif)</label>
+          <input type="text" id="joueur5" name="joueur5">
+
+          <div class="case">
+            <input type="checkbox" id="etudiant" name="etudiant">
+            <label for="etudiant">Notre équipe est composée d'étudiants (tarif réduit)</label>
+          </div>
+
+          <label for="message">Un mot pour l'organisation (besoin particulier, question…)</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </fieldset>
+
+        <div class="case">
+          <input type="checkbox" id="reglement" name="reglement" required>
+          <label for="reglement">J'accepte le règlement du tournoi et la charte du fair-play</label>
+        </div>
+
+        <p><br><button type="submit" class="bouton">Inscrire mon équipe</button></p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2027 Nanterre Street Cup – Projet étudiant, Master STAPS Management du Sport, Université Paris Nanterre.</p>
+  </footer>
+
+</body>
+</html>
